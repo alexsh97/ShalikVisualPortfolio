@@ -3,7 +3,7 @@ import { Header, Contact, Footer } from '../shared';
 
 export const metadata: Metadata = {
   title: 'Our Team — Shalik Visual',
-  description: 'Meet the nine creatives behind Shalik Visual, an independent film and visual production team.',
+  description: 'Meet the ten creatives behind Shalik Visual, an independent film and visual production team.',
 };
 
 const profiles = [
@@ -16,6 +16,7 @@ const profiles = [
   'Photographer',
   null,
   null,
+  null,
 ];
 
 export default function Team() {
@@ -26,17 +27,16 @@ export default function Team() {
         <section className="section team-intro">
           <div className="section-head">
             <span className="eyebrow">SHALIK VISUAL / OUR TEAM</span>
-            <span className="eyebrow">09 PEOPLE. ONE SHARED VISION.</span>
+            <span className="eyebrow">10 PEOPLE. ONE SHARED VISION.</span>
           </div>
           <h1>INDEPENDENT MINDS.<br /><em>SHARED VISION.</em></h1>
-          <p>We’re a team of nine creatives bringing different skills and perspectives to every production—from the first idea to the final cut.</p>
+          <p>We’re a team of ten creatives bringing different skills and perspectives to every production, from the first idea to the final cut.</p>
         </section>
         <section className="section team-section" aria-labelledby="team-heading">
           <div className="section-head team-grid-heading">
             <h2 id="team-heading">The people behind the picture.</h2>
             <span className="eyebrow">MEET SHALIK VISUAL</span>
           </div>
-          <p className="team-draft-note">Meet our team. More portraits and introductions are coming soon.</p>
           <div className="team-grid">
             {profiles.map((role, index) => (
               <article className="team-card" key={index}>
@@ -64,6 +64,14 @@ export default function Team() {
                   <div className="team-portrait team-portrait-photo"><img src="/media/vlad-revich.jpg" alt="Vlad Revich" loading="lazy" width="4603" height="3069"/><span className="team-photo-number" aria-hidden="true">08</span></div>
                   <div className="team-profile-heading"><h3>Vlad Revich</h3><span className="team-role">Cinematographer · Photographer · Editor</span></div>
                   <p>Vlad is a talented cinematographer, photographer and editor with a distinctive way of seeing the world. He combines his creative perspective with each client's vision, shaping their story through thoughtful framing, expressive imagery and editing that brings it all together.</p>
+                </> : index === 8 ? <>
+                  <div className="team-portrait team-portrait-photo"><img src="/media/marcel-sbranchella.jpg" alt="Marcel Sbranchella" loading="lazy" width="1536" height="1152" style={{objectPosition:'70% center'}}/><span className="team-photo-number" aria-hidden="true">09</span></div>
+                  <div className="team-profile-heading"><h3>Marcel Sbranchella</h3><span className="team-role">Portrait photographer · Wet plate collodion</span></div>
+                  <p>Marcel specialises in portrait photography, working with both digital techniques and the nineteenth-century wet plate collodion process. He combines an artistic eye with an engineering mindset and is currently transforming a trailer into a large-format camera.</p>
+                </> : index === 9 ? <>
+                  <div className="team-portrait team-portrait-photo"><img src="/media/kasia-rokicka.png" alt="Kasia Rokicka" loading="lazy" width="1825" height="2738"/><span className="team-photo-number" aria-hidden="true">10</span></div>
+                  <div className="team-profile-heading"><h3>Kasia Rokicka</h3><span className="team-role">Photographer · Women, families &amp; maternity</span></div>
+                  <p>Kasia is a Warsaw-based photographer specialising in women's portraits, family photography and maternity sessions. Her work celebrates women at different stages of life, from individual portraits to images that preserve the shared moments and close bonds of family life.</p>
                 </> : <>
                 {index === 2 ? <div className="team-portrait team-portrait-photo"><img src="/media/aleksander-drozd.png" alt="Aleksander Drozd" loading="lazy" width="2075" height="3130"/><span className="team-photo-number" aria-hidden="true">03</span></div> : index === 4 ? <div className="team-portrait team-portrait-photo"><img src="/media/gabriele-giglio.jpeg" alt="Gabriele Giglio" loading="lazy" width="800" height="800"/><span className="team-photo-number" aria-hidden="true">05</span></div> : (
                 <div className="team-portrait" role="img" aria-label={`Portrait to be added for team member ${index + 1}`}>

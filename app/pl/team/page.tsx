@@ -3,7 +3,7 @@ import { Header, Contact, Footer } from '../shared';
 
 export const metadata: Metadata = {
   title: "Nasz zespół — Shalik Visual",
-  description: "Poznaj dziewięć kreatywnych osób tworzących Shalik Visual — niezależny zespół produkcji filmowej i wizualnej.",
+  description: "Poznaj dziesięć kreatywnych osób tworzących Shalik Visual, niezależny zespół produkcji filmowej i wizualnej.",
 };
 
 const profiles = [
@@ -16,6 +16,7 @@ const profiles = [
   "Fotografia",
   null,
   null,
+  null,
 ];
 
 export default function Team() {
@@ -26,17 +27,16 @@ export default function Team() {
         <section className="section team-intro">
           <div className="section-head">
             <span className="eyebrow">SHALIK VISUAL / NASZ ZESPÓŁ</span>
-            <span className="eyebrow">09 OSÓB. JEDNA WSPÓLNA WIZJA.</span>
+            <span className="eyebrow">10 OSÓB. JEDNA WSPÓLNA WIZJA.</span>
           </div>
           <h1>NIEZALEŻNE UMYSŁY.<br /><em>WSPÓLNA WIZJA.</em></h1>
-          <p>Jesteśmy zespołem dziewięciu kreatywnych osób. Łączymy różne umiejętności i perspektywy w każdej produkcji — od pierwszego pomysłu po ostatnie cięcie.</p>
+          <p>Jesteśmy zespołem dziesięciu kreatywnych osób. Łączymy różne umiejętności i perspektywy w każdej produkcji, od pierwszego pomysłu po ostatnie cięcie.</p>
         </section>
         <section className="section team-section" aria-labelledby="team-heading">
           <div className="section-head team-grid-heading">
             <h2 id="team-heading">Ludzie stojący za obrazem.</h2>
             <span className="eyebrow">POZNAJ SHALIK VISUAL</span>
           </div>
-          <p className="team-draft-note">Poznaj nasz zespół. Kolejne portrety i sylwetki pojawią się wkrótce.</p>
           <div className="team-grid">
             {profiles.map((role, index) => (
               <article className="team-card" key={index}>
@@ -64,6 +64,14 @@ export default function Team() {
                   <div className="team-portrait team-portrait-photo"><img src="/media/vlad-revich.jpg" alt="Vlad Revich" loading="lazy" width="4603" height="3069"/><span className="team-photo-number" aria-hidden="true">08</span></div>
                   <div className="team-profile-heading"><h3>Vlad Revich</h3><span className="team-role">Operator · Fotograf · Montażysta</span></div>
                   <p>Vlad to utalentowany operator, fotograf i montażysta o własnym spojrzeniu na świat. Łączy autorską wrażliwość z wizją i oczekiwaniami klienta, opowiadając jego historię poprzez przemyślane kadry, wyraziste obrazy i montaż, który nadaje całości rytm i spójny charakter.</p>
+                </> : index === 8 ? <>
+                  <div className="team-portrait team-portrait-photo"><img src="/media/marcel-sbranchella.jpg" alt="Marcel Sbranchella" loading="lazy" width="1536" height="1152" style={{objectPosition:'70% center'}}/><span className="team-photo-number" aria-hidden="true">09</span></div>
+                  <div className="team-profile-heading"><h3>Marcel Sbranchella</h3><span className="team-role">Fotograf portretowy · Mokra płyta kolodionowa</span></div>
+                  <p>Marcel specjalizuje się w fotografii portretowej, zarówno cyfrowej, jak i wykonywanej XIX-wieczną techniką mokrej płyty kolodionowej. Łączy artystyczną wrażliwość z inżynierskim podejściem. Obecnie realizuje niezwykły projekt: przekształca przyczepę w aparat wielkoformatowy.</p>
+                </> : index === 9 ? <>
+                  <div className="team-portrait team-portrait-photo"><img src="/media/kasia-rokicka.png" alt="Kasia Rokicka" loading="lazy" width="1825" height="2738"/><span className="team-photo-number" aria-hidden="true">10</span></div>
+                  <div className="team-profile-heading"><h3>Kasia Rokicka</h3><span className="team-role">Fotografka · Sesje kobiece, rodzinne i ciążowe</span></div>
+                  <p>Kasia jest fotografką z Warszawy, specjalizującą się w sesjach kobiecych, rodzinnych i ciążowych. Jej fotografia towarzyszy kobietom na różnych etapach życia: od indywidualnych portretów po zdjęcia, które zachowują wspólne chwile, bliskość i rodzinne więzi.</p>
                 </> : <>
                 {index === 2 ? <div className="team-portrait team-portrait-photo"><img src="/media/aleksander-drozd.png" alt="Aleksander Drozd" loading="lazy" width="2075" height="3130"/><span className="team-photo-number" aria-hidden="true">03</span></div> : index === 4 ? <div className="team-portrait team-portrait-photo"><img src="/media/gabriele-giglio.jpeg" alt="Gabriele Giglio" loading="lazy" width="800" height="800"/><span className="team-photo-number" aria-hidden="true">05</span></div> : (
                 <div className="team-portrait" role="img" aria-label={`Portret członka zespołu ${index + 1} — wkrótce`}>
