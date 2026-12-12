@@ -70,3 +70,9 @@ input,textarea,select,button{font-family:inherit}.header nav{gap:clamp(14px,2.3v
 .partner-logo-grid li.partner-logo-light-ink img{filter:grayscale(1) contrast(3) brightness(1.4)}
 @media(max-width:1000px){.partner-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.partner-logo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.partner-logo-grid li{height:130px}.partner-logo-grid li img{padding:14px}}
+
+.partner-logo-grid li.partner-logo-white img{filter:brightness(0) invert(1)}
+
+.partner-logo-grid li.partner-logo-accessibility img{filter:grayscale(1) brightness(2.5) contrast(5)}
+
+.partner-logo-grid li.partner-logo-marsz img{filter:grayscale(1) invert(1) brightness(4) contrast(3)}

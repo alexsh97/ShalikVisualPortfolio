@@ -3,7 +3,7 @@ import { Header, Contact, Footer } from '../shared';
 
 export const metadata: Metadata = {
   title: 'Our Team — Shalik Visual',
-  description: 'Meet the ten creatives behind Shalik Visual, an independent film and visual production team.',
+  description: 'Meet the eleven creatives behind Shalik Visual, an independent film and visual production team.',
 };
 
 const profiles = [
@@ -17,6 +17,7 @@ const profiles = [
   null,
   null,
   null,
+  null,
 ];
 
 export default function Team() {
@@ -27,10 +28,10 @@ export default function Team() {
         <section className="section team-intro">
           <div className="section-head">
             <span className="eyebrow">SHALIK VISUAL / OUR TEAM</span>
-            <span className="eyebrow">10 PEOPLE. ONE SHARED VISION.</span>
+            <span className="eyebrow">11 PEOPLE. ONE SHARED VISION.</span>
           </div>
           <h1>INDEPENDENT MINDS.<br /><em>SHARED VISION.</em></h1>
-          <p>We’re a team of ten creatives bringing different skills and perspectives to every production, from the first idea to the final cut.</p>
+          <p>We’re a team of eleven creatives bringing different skills and perspectives to every production, from the first idea to the final cut.</p>
         </section>
         <section className="section team-section" aria-labelledby="team-heading">
           <div className="section-head team-grid-heading">
@@ -49,9 +50,9 @@ export default function Team() {
                   <div className="team-profile-heading"><h3>Arkadiusz Pawlik</h3><span className="team-role">Co-founder · Producer</span></div>
                   <p>With eight years in project management, sales, events and workshops, he connects people and ideas. Open-minded and approachable, he finds common ground across backgrounds, builds lasting relationships and brings the right people together to turn creative plans into productions.</p>
                 </> : index === 3 ? <>
-                  <div className="team-portrait team-portrait-photo"><img src="/media/natalia-pabijan.jpg" alt="Natalia Pabijan" loading="lazy" width="3921" height="5881"/><span className="team-photo-number" aria-hidden="true">04</span></div>
-                  <div className="team-profile-heading"><h3>Natalia Pabijan</h3><span className="team-role">Shalik Studio Manager · Actress · Model · Costumes</span></div>
-                  <p>Natalia is an arts graduate, professional model and the face of Shalik Studio. She brings passion and commitment to managing the studio, acting and costume work, combining artistic sensitivity with creative energy on set. Away from the studio, she enjoys spending time in the saddle.</p>
+                  <div className="team-portrait team-portrait-photo"><img src="/media/vlad-revich.jpg" alt="Vlad Revich" loading="lazy" width="4603" height="3069"/><span className="team-photo-number" aria-hidden="true">04</span></div>
+                  <div className="team-profile-heading"><h3>Vlad Revich</h3><span className="team-role">Cinematographer · Photographer · Editor</span></div>
+                  <p>Vlad is a talented cinematographer, photographer and editor with a distinctive way of seeing the world. He combines his creative perspective with each client's vision, shaping their story through thoughtful framing, expressive imagery and editing that brings it all together.</p>
                 </> : index === 5 ? <>
                   <div className="team-portrait team-portrait-photo"><img src="/media/izabela-juszczak.png" alt="Izabela Juszczak" loading="lazy" width="900" height="896" style={{objectPosition:'left center'}}/><span className="team-photo-number" aria-hidden="true">06</span></div>
                   <div className="team-profile-heading"><h3>Izabela Juszczak</h3><span className="team-role">Graphic Designer · Social Media Marketing</span></div>
@@ -61,9 +62,9 @@ export default function Team() {
                   <div className="team-profile-heading"><h3>Adam Burkiewicz</h3><span className="team-role">Camera operator · Photographer · Drone operator</span></div>
                   <p>Adam is a young, ambitious filmmaker who works behind the camera, flies drones and edits footage. He combines photography with hands-on technical support on location. Beyond production, he actively serves with the Volunteer Fire Brigade in Połomia Duża, bringing commitment to both roles.</p>
                 </> : index === 7 ? <>
-                  <div className="team-portrait team-portrait-photo"><img src="/media/vlad-revich.jpg" alt="Vlad Revich" loading="lazy" width="4603" height="3069"/><span className="team-photo-number" aria-hidden="true">08</span></div>
-                  <div className="team-profile-heading"><h3>Vlad Revich</h3><span className="team-role">Cinematographer · Photographer · Editor</span></div>
-                  <p>Vlad is a talented cinematographer, photographer and editor with a distinctive way of seeing the world. He combines his creative perspective with each client's vision, shaping their story through thoughtful framing, expressive imagery and editing that brings it all together.</p>
+                  <div className="team-portrait team-portrait-photo"><img src="/media/jakub-kazusek.jpg" alt="Jakub Kazusek" loading="lazy" width="1393" height="929"/><span className="team-photo-number" aria-hidden="true">08</span></div>
+                  <div className="team-profile-heading"><h3>Jakub Kazusek</h3><span className="team-role">Director · Photographer</span></div>
+                  <p>Jakub is a director and photographer with a dark, cinematic style. He also writes scripts, edits, manages productions and prepares projects for release. His work blends Slavic mystique with a dash of golden rum and a touch of magic, giving each story a distinctive atmosphere.</p>
                 </> : index === 8 ? <>
                   <div className="team-portrait team-portrait-photo"><img src="/media/marcel-sbranchella.jpg" alt="Marcel Sbranchella" loading="lazy" width="1536" height="1152" style={{objectPosition:'70% center'}}/><span className="team-photo-number" aria-hidden="true">09</span></div>
                   <div className="team-profile-heading"><h3>Marcel Sbranchella</h3><span className="team-role">Portrait photographer · Wet plate collodion</span></div>
@@ -72,6 +73,10 @@ export default function Team() {
                   <div className="team-portrait team-portrait-photo"><img src="/media/kasia-rokicka.png" alt="Kasia Rokicka" loading="lazy" width="1825" height="2738"/><span className="team-photo-number" aria-hidden="true">10</span></div>
                   <div className="team-profile-heading"><h3>Kasia Rokicka</h3><span className="team-role">Photographer · Women, families &amp; maternity</span></div>
                   <p>Kasia is a Warsaw-based photographer specialising in women's portraits, family photography and maternity sessions. Her work celebrates women at different stages of life, from individual portraits to images that preserve the shared moments and close bonds of family life.</p>
+                </> : index === 10 ? <>
+                  <div className="team-portrait team-portrait-photo"><img src="/media/natalia-litwiniuk-karwowska.jpg" alt="Natalia Litwiniuk-Karwowska" loading="lazy" width="4160" height="6240" style={{objectPosition:'center 55%'}}/><span className="team-photo-number" aria-hidden="true">11</span></div>
+                  <div className="team-profile-heading"><h3>Natalia Litwiniuk-Karwowska</h3><span className="team-role">PJM interpreter · Accessibility expert</span></div>
+                  <p>Natalia is a partner at Kancelaria Dostępności, a certified Polish Sign Language (PJM) interpreter with 20 years of experience and an information and communication accessibility expert. She interprets parliamentary proceedings, conferences, galas, workshops and university classes live.</p>
                 </> : <>
                 {index === 2 ? <div className="team-portrait team-portrait-photo"><img src="/media/aleksander-drozd.png" alt="Aleksander Drozd" loading="lazy" width="2075" height="3130"/><span className="team-photo-number" aria-hidden="true">03</span></div> : index === 4 ? <div className="team-portrait team-portrait-photo"><img src="/media/gabriele-giglio.jpeg" alt="Gabriele Giglio" loading="lazy" width="800" height="800"/><span className="team-photo-number" aria-hidden="true">05</span></div> : (
                 <div className="team-portrait" role="img" aria-label={`Portrait to be added for team member ${index + 1}`}>
