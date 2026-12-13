@@ -74,5 +74,3 @@ input,textarea,select,button{font-family:inherit}.header nav{gap:clamp(14px,2.3v
 .partner-logo-grid li.partner-logo-white img{filter:brightness(0) invert(1)}
 
 .partner-logo-grid li.partner-logo-accessibility img{filter:grayscale(1) brightness(2.5) contrast(5)}
-
-.partner-logo-grid li.partner-logo-marsz img{filter:grayscale(1) invert(1) brightness(4) contrast(3)}
